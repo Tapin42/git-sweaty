@@ -56218,5 +56218,18 @@
     "start_date_local": "2026-11-28T10:05:14",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 8936.25,
+    "elevation_gain": 65.0,
+    "id": "25238774065",
+    "moving_time": 2771.4429931640625,
+    "name": "Madison Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-11-29T11:40:03",
+    "type": "Run",
+    "year": 2026
   }
 ]

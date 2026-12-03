@@ -38933,6 +38933,15 @@
       "type": "WeightTraining",
       "url": "https://connect.garmin.com/modern/activity/25251952394",
       "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 13,
+      "name": "TrainingPeaks Virtual - Workout: Bike -",
+      "subtype": "virtual_ride",
+      "type": "VirtualRide",
+      "url": "https://connect.garmin.com/modern/activity/25272251445",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -75424,6 +75433,15 @@
           "distance": 26397.1796875,
           "elevation_gain": 187.0,
           "moving_time": 3615.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "25272251445"
+          ],
+          "count": 1,
+          "distance": 28089.779296875,
+          "elevation_gain": 176.0,
+          "moving_time": 3610.0
         }
       },
       "VirtualRun": {
@@ -76110,7 +76128,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/navratil42",
-  "generated_at": "2026-12-02T15:07:00.191777+00:00",
+  "generated_at": "2026-12-03T15:07:16.244788+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/navratil42",
   "repo": "Tapin42/git-sweaty",

@@ -56244,5 +56244,18 @@
     "start_date_local": "2026-11-30T19:06:40",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 28089.779296875,
+    "elevation_gain": 176.0,
+    "id": "25272251445",
+    "moving_time": 3610.0,
+    "name": "TrainingPeaks Virtual - Workout: Bike -",
+    "raw_activity_type": "virtual_ride",
+    "raw_type": "virtual_ride",
+    "start_date_local": "2026-12-02T13:18:48",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

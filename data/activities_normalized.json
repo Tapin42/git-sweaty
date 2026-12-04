@@ -56257,5 +56257,18 @@
     "start_date_local": "2026-12-02T13:18:48",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 10711.4697265625,
+    "elevation_gain": 83.0,
+    "id": "25284907208",
+    "moving_time": 3544.2029876708984,
+    "name": "Fitchburg Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-03T18:05:13",
+    "type": "Run",
+    "year": 2026
   }
 ]

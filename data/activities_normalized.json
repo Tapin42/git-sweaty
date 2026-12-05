@@ -56270,5 +56270,31 @@
     "start_date_local": "2026-12-03T18:05:13",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 14782.16015625,
+    "elevation_gain": 113.0,
+    "id": "25294365967",
+    "moving_time": 2414.0,
+    "name": "TrainingPeaks Virtual - Workout: Bike -",
+    "raw_activity_type": "virtual_ride",
+    "raw_type": "virtual_ride",
+    "start_date_local": "2026-12-04T17:10:20",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25295234883",
+    "moving_time": 1121.931,
+    "name": "Evening workout \ud83c\udfcb\ufe0f",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-04T18:11:16",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]

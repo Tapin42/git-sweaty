@@ -56296,5 +56296,31 @@
     "start_date_local": "2026-12-04T18:11:16",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 35141.83984375,
+    "elevation_gain": 90.0,
+    "id": "25303254240",
+    "moving_time": 4517.0,
+    "name": "TrainingPeaks Virtual - Workout: Bike -",
+    "raw_activity_type": "virtual_ride",
+    "raw_type": "virtual_ride",
+    "start_date_local": "2026-12-05T11:49:08",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 10785.58984375,
+    "elevation_gain": 77.0,
+    "id": "25311570360",
+    "moving_time": 3522.2689819335938,
+    "name": "Madison Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-06T08:05:10",
+    "type": "Run",
+    "year": 2026
   }
 ]

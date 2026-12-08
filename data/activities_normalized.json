@@ -56322,5 +56322,18 @@
     "start_date_local": "2026-12-06T08:05:10",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 6887.60986328125,
+    "elevation_gain": 62.0,
+    "id": "25331972192",
+    "moving_time": 2202.5159912109375,
+    "name": "Springfield Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-08T08:02:27",
+    "type": "Run",
+    "year": 2026
   }
 ]

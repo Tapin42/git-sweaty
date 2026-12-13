@@ -56361,5 +56361,31 @@
     "start_date_local": "2026-12-09T08:07:43",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 15125.2900390625,
+    "elevation_gain": 140.0,
+    "id": "25375841436",
+    "moving_time": 4150.0,
+    "name": "Madison Cycling",
+    "raw_activity_type": "cycling",
+    "raw_type": "cycling",
+    "start_date_local": "2026-12-12T11:08:11",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 4397.56982421875,
+    "elevation_gain": 18.0,
+    "id": "25376237153",
+    "moving_time": 1650.7139892578125,
+    "name": "Madison Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-12T13:06:07",
+    "type": "Run",
+    "year": 2026
   }
 ]

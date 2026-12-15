@@ -56400,5 +56400,18 @@
     "start_date_local": "2026-12-13T10:29:03",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 9723.4697265625,
+    "elevation_gain": 77.0,
+    "id": "25403972140",
+    "moving_time": 3012.89599609375,
+    "name": "Waunakee Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-15T08:14:02",
+    "type": "Run",
+    "year": 2026
   }
 ]

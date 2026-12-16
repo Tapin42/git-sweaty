@@ -56413,5 +56413,18 @@
     "start_date_local": "2026-12-15T08:14:02",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25410157870",
+    "moving_time": 1488.016,
+    "name": "Afternoon workout \ud83d\udcaa",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-15T18:57:29",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]

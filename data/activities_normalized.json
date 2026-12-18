@@ -56439,5 +56439,31 @@
     "start_date_local": "2026-12-16T08:15:37",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25428984170",
+    "moving_time": 3044.0,
+    "name": "Afternoon workout \ud83d\udcaa",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-17T13:11:28",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 8354.91015625,
+    "elevation_gain": 49.0,
+    "id": "25429679856",
+    "moving_time": 2764.263984680176,
+    "name": "Madison Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-17T18:08:03",
+    "type": "Run",
+    "year": 2026
   }
 ]

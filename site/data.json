@@ -39068,6 +39068,24 @@
       "type": "VirtualRide",
       "url": "https://connect.garmin.com/modern/activity/25415048508",
       "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 13,
+      "name": "Afternoon workout \ud83d\udcaa",
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "url": "https://connect.garmin.com/modern/activity/25428984170",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 18,
+      "name": "Madison Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25429679856",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -74453,6 +74471,15 @@
           "distance": 9723.4697265625,
           "elevation_gain": 77.0,
           "moving_time": 3012.89599609375
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "25429679856"
+          ],
+          "count": 1,
+          "distance": 8354.91015625,
+          "elevation_gain": 49.0,
+          "moving_time": 2764.263984680176
         }
       },
       "Swim": {
@@ -76185,6 +76212,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1488.016
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "25428984170"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3044.0
         }
       },
       "kayaking_v2": {
@@ -76380,7 +76416,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/navratil42",
-  "generated_at": "2026-12-17T15:04:44.593884+00:00",
+  "generated_at": "2026-12-18T15:05:06.497105+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/navratil42",
   "repo": "Tapin42/git-sweaty",

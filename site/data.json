@@ -39086,6 +39086,24 @@
       "type": "Run",
       "url": "https://connect.garmin.com/modern/activity/25429679856",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 10,
+      "name": "TrainingPeaks Virtual - Workout: Bike -",
+      "subtype": "virtual_ride",
+      "type": "VirtualRide",
+      "url": "https://connect.garmin.com/modern/activity/25446320586",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 15,
+      "name": "Afternoon workout \ud83d\udcaa",
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "url": "https://connect.garmin.com/modern/activity/25448120517",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -75694,6 +75712,15 @@
           "distance": 30025.810546875,
           "elevation_gain": 172.0,
           "moving_time": 3913.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "25446320586"
+          ],
+          "count": 1,
+          "distance": 43127.01953125,
+          "elevation_gain": 114.0,
+          "moving_time": 5413.0
         }
       },
       "VirtualRun": {
@@ -76221,6 +76248,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3044.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "25448120517"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1449.407
         }
       },
       "kayaking_v2": {
@@ -76416,7 +76452,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/navratil42",
-  "generated_at": "2026-12-19T15:04:08.944035+00:00",
+  "generated_at": "2026-12-20T15:04:24.476009+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/navratil42",
   "repo": "Tapin42/git-sweaty",

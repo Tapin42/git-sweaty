@@ -56491,5 +56491,44 @@
     "start_date_local": "2026-12-19T15:36:37",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 13907.7900390625,
+    "elevation_gain": 62.0,
+    "id": "25456198661",
+    "moving_time": 4332.579010009766,
+    "name": "Madison Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-20T10:50:56",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 1920.239990234375,
+    "elevation_gain": 0.0,
+    "id": "25458064957",
+    "moving_time": 2044.22705078125,
+    "name": "Pool Swim",
+    "raw_activity_type": "lap_swimming",
+    "raw_type": "lap_swimming",
+    "start_date_local": "2026-12-20T16:16:51",
+    "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 982.97998046875,
+    "elevation_gain": 0.0,
+    "id": "25463045180",
+    "moving_time": 1243.3389892578125,
+    "name": "Pool Swim",
+    "raw_activity_type": "lap_swimming",
+    "raw_type": "lap_swimming",
+    "start_date_local": "2026-12-21T07:44:08",
+    "type": "Swim",
+    "year": 2026
   }
 ]

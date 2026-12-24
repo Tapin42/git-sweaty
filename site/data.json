@@ -39140,6 +39140,24 @@
       "type": "WeightTraining",
       "url": "https://connect.garmin.com/modern/activity/25468169402",
       "year": 2026
+    },
+    {
+      "date": "2026-12-23",
+      "hour": 8,
+      "name": "Afternoon workout \ud83d\udcaa",
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "url": "https://connect.garmin.com/modern/activity/25485562482",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-23",
+      "hour": 17,
+      "name": "North Olmsted Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25488348977",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -74543,6 +74561,15 @@
           "distance": 13907.7900390625,
           "elevation_gain": 62.0,
           "moving_time": 4332.579010009766
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            "25488348977"
+          ],
+          "count": 1,
+          "distance": 7810.2001953125,
+          "elevation_gain": 29.0,
+          "moving_time": 2449.2649841308594
         }
       },
       "Swim": {
@@ -76329,6 +76356,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3241.0
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            "25485562482"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1031.47603125
         }
       },
       "kayaking_v2": {
@@ -76524,7 +76560,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/navratil42",
-  "generated_at": "2026-12-23T15:05:25.180480+00:00",
+  "generated_at": "2026-12-24T15:05:05.562031+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/navratil42",
   "repo": "Tapin42/git-sweaty",

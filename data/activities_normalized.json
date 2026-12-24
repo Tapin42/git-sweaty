@@ -56543,5 +56543,31 @@
     "start_date_local": "2026-12-21T08:21:35",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25485562482",
+    "moving_time": 1031.47603125,
+    "name": "Afternoon workout \ud83d\udcaa",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-23T08:45:42",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 7810.2001953125,
+    "elevation_gain": 29.0,
+    "id": "25488348977",
+    "moving_time": 2449.2649841308594,
+    "name": "North Olmsted Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-23T17:22:37",
+    "type": "Run",
+    "year": 2026
   }
 ]

@@ -56595,5 +56595,18 @@
     "start_date_local": "2026-12-26T13:09:33",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 14512.3203125,
+    "elevation_gain": 108.0,
+    "id": "25523844015",
+    "moving_time": 4381.5980224609375,
+    "name": "University Heights Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-27T09:52:21",
+    "type": "Run",
+    "year": 2026
   }
 ]

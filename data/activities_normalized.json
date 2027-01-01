@@ -56621,5 +56621,31 @@
     "start_date_local": "2026-12-30T17:21:59",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 6344.5498046875,
+    "elevation_gain": 38.0,
+    "id": "25569492869",
+    "moving_time": 1973.3380126953125,
+    "name": "Waunakee Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-31T10:15:42",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25570348167",
+    "moving_time": 957.744,
+    "name": "Afternoon workout \ud83d\udcaa",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-31T11:12:06",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]

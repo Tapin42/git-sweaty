@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:05:10.918560+00:00",
+  "generated_at": "2027-01-01T15:04:45.929008+00:00",
   "years": {
     "2011": {
       "Hike": {
@@ -35428,6 +35428,15 @@
           "distance": 14512.3203125,
           "elevation_gain": 108.0,
           "moving_time": 4381.5980224609375
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "25569492869"
+          ],
+          "count": 1,
+          "distance": 6344.5498046875,
+          "elevation_gain": 38.0,
+          "moving_time": 1973.3380126953125
         }
       },
       "Swim": {
@@ -37241,6 +37250,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1365.098
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "25570348167"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 957.744
         }
       },
       "kayaking_v2": {

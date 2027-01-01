@@ -39194,6 +39194,24 @@
       "type": "VirtualRide",
       "url": "https://connect.garmin.com/modern/activity/25561551262",
       "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 10,
+      "name": "Waunakee Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25569492869",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 11,
+      "name": "Afternoon workout \ud83d\udcaa",
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "url": "https://connect.garmin.com/modern/activity/25570348167",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -74624,6 +74642,15 @@
           "distance": 14512.3203125,
           "elevation_gain": 108.0,
           "moving_time": 4381.5980224609375
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "25569492869"
+          ],
+          "count": 1,
+          "distance": 6344.5498046875,
+          "elevation_gain": 38.0,
+          "moving_time": 1973.3380126953125
         }
       },
       "Swim": {
@@ -76437,6 +76464,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1365.098
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "25570348167"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 957.744
         }
       },
       "kayaking_v2": {
@@ -76632,7 +76668,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/navratil42",
-  "generated_at": "2026-12-31T15:05:10.970393+00:00",
+  "generated_at": "2027-01-01T15:04:45.967478+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/navratil42",
   "repo": "Tapin42/git-sweaty",
@@ -76767,6 +76803,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
